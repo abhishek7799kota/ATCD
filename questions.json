@@ -2,1092 +2,213 @@
   "quiz": [
     {
       "id": 1,
-      "question": "Compiler translates:",
-      "options": [
-        "Machine code to source code",
-        "Source code to machine code",
-        "Assembly to source code",
-        "None"
-      ],
-      "answer": "Source code to machine code"
+      "question": "An event in Java AWT is:",
+      "options": ["A method", "An object representing a user action", "A class", "A variable"],
+      "answer": "An object representing a user action"
     },
     {
       "id": 2,
-      "question": "Interpreter translates:",
-      "options": [
-        "Entire program at once",
-        "Line by line",
-        "Block by block",
-        "None"
-      ],
-      "answer": "Line by line"
+      "question": "Which of the following is an event source?",
+      "options": ["Button", "ActionListener", "Graphics", "LayoutManager"],
+      "answer": "Button"
     },
     {
       "id": 3,
-      "question": "Lexical analyzer produces:",
-      "options": [
-        "Parse tree",
-        "Tokens",
-        "Object code",
-        "Assembly code"
-      ],
-      "answer": "Tokens"
+      "question": "An event listener is:",
+      "options": ["A component", "An interface that receives events", "A container", "A layout manager"],
+      "answer": "An interface that receives events"
     },
     {
       "id": 4,
-      "question": "Token in compiler means:",
-      "options": [
-        "Keyword",
-        "Identifier",
-        "Smallest meaningful unit",
-        "Variable"
-      ],
-      "answer": "Smallest meaningful unit"
+      "question": "The Delegation Event Model was introduced in:",
+      "options": ["Java 1.0", "Java 1.1", "Java 2", "Java 5"],
+      "answer": "Java 1.1"
     },
     {
       "id": 5,
-      "question": "Lexeme is:",
-      "options": [
-        "Pattern",
-        "Actual character sequence",
-        "Grammar",
-        "Rule"
-      ],
-      "answer": "Actual character sequence"
+      "question": "In Delegation Event Model, events are handled by:",
+      "options": ["Compiler", "Event Listeners", "JVM only", "Parser"],
+      "answer": "Event Listeners"
     },
     {
       "id": 6,
-      "question": "Pattern describes:",
-      "options": [
-        "Set of lexemes",
-        "Tokens only",
-        "Parse tree",
-        "Code"
-      ],
-      "answer": "Set of lexemes"
+      "question": "Which package contains AWT classes?",
+      "options": ["java.io", "java.awt", "java.net", "java.sql"],
+      "answer": "java.awt"
     },
     {
       "id": 7,
-      "question": "Regular expression is used for:",
-      "options": [
-        "Parsing",
-        "Token specification",
-        "Code generation",
-        "Optimization"
-      ],
-      "answer": "Token specification"
+      "question": "Which class is the superclass of all AWT components?",
+      "options": ["Object", "Component", "Container", "Frame"],
+      "answer": "Component"
     },
     {
       "id": 8,
-      "question": "LEX tool generates:",
-      "options": [
-        "Parser",
-        "Compiler",
-        "Lexical analyzer",
-        "Linker"
-      ],
-      "answer": "Lexical analyzer"
+      "question": "Which class is an event class?",
+      "options": ["ActionEvent", "Frame", "Button", "Panel"],
+      "answer": "ActionEvent"
     },
     {
       "id": 9,
-      "question": "First phase of compiler:",
-      "options": [
-        "Syntax Analysis",
-        "Semantic Analysis",
-        "Lexical Analysis",
-        "Optimization"
-      ],
-      "answer": "Lexical Analysis"
+      "question": "ActionEvent is generated when:",
+      "options": ["Mouse moves", "Button is clicked", "Key is pressed", "Window closes"],
+      "answer": "Button is clicked"
     },
     {
       "id": 10,
-      "question": "Error handler:",
-      "options": [
-        "Generates code",
-        "Detects errors",
-        "Creates tokens",
-        "Parses input"
-      ],
-      "answer": "Detects errors"
+      "question": "Which interface handles ActionEvent?",
+      "options": ["MouseListener", "KeyListener", "ActionListener", "WindowListener"],
+      "answer": "ActionListener"
     },
     {
       "id": 11,
-      "question": "A pass means:",
-      "options": [
-        "One scan of source program",
-        "One token",
-        "One grammar",
-        "One parser"
-      ],
-      "answer": "One scan of source program"
+      "question": "Mouse events are handled using:",
+      "options": ["MouseListener", "ActionListener", "KeyListener", "FocusListener"],
+      "answer": "MouseListener"
     },
     {
       "id": 12,
-      "question": "Front-end phase includes:",
-      "options": [
-        "Code Generation",
-        "Lexical Analysis",
-        "Optimization",
-        "Linking"
-      ],
-      "answer": "Lexical Analysis"
+      "question": "Which method is called when the mouse is clicked?",
+      "options": ["mousePressed()", "mouseMoved()", "mouseClicked()", "mouseDragged()"],
+      "answer": "mouseClicked()"
     },
     {
       "id": 13,
-      "question": "Back-end phase includes:",
-      "options": [
-        "Parsing",
-        "Semantic Analysis",
-        "Code Generation",
-        "Scanning"
-      ],
-      "answer": "Code Generation"
+      "question": "Which method is called when a key is pressed?",
+      "options": ["keyPressed()", "keyTyped()", "keyReleased()", "mousePressed()"],
+      "answer": "keyPressed()"
     },
     {
       "id": 14,
-      "question": "Linker creates:",
-      "options": [
-        "Tokens",
-        "Parse Tree",
-        "Executable file",
-        "Grammar"
-      ],
-      "answer": "Executable file"
+      "question": "KeyListener interface contains:",
+      "options": ["1 method", "2 methods", "3 methods", "4 methods"],
+      "answer": "3 methods"
     },
     {
       "id": 15,
-      "question": "Identifier RE:",
-      "options": [
-        "[0-9]+",
-        "[a-zA-Z_][a-zA-Z0-9_]*",
-        "*",
-        "+"
-      ],
-      "answer": "[a-zA-Z_][a-zA-Z0-9_]*"
+      "question": "Which is NOT a KeyListener method?",
+      "options": ["keyPressed()", "keyReleased()", "keyTyped()", "keyClicked()"],
+      "answer": "keyClicked()"
     },
     {
       "id": 16,
-      "question": "Integer RE:",
-      "options": [
-        "[0-9]+",
-        "[a-z]+",
-        "*",
-        "+"
-      ],
-      "answer": "[0-9]+"
+      "question": "Adapter classes are used to:",
+      "options": ["Handle database", "Provide default implementations of listener interfaces", "Create layouts", "Compile programs"],
+      "answer": "Provide default implementations of listener interfaces"
     },
     {
       "id": 17,
-      "question": "CFG stands for:",
-      "options": [
-        "Context Free Grammar",
-        "Compiler Free Grammar",
-        "Code Free Grammar",
-        "Context Function Grammar"
-      ],
-      "answer": "Context Free Grammar"
+      "question": "WindowAdapter is an example of:",
+      "options": ["Interface", "Component", "Adapter Class", "Event Source"],
+      "answer": "Adapter Class"
     },
     {
       "id": 18,
-      "question": "Root of parse tree is:",
-      "options": [
-        "Terminal",
-        "Start symbol",
-        "Identifier",
-        "Token"
-      ],
-      "answer": "Start symbol"
+      "question": "A container can:",
+      "options": ["Store files", "Contain other components", "Compile code", "Handle threads"],
+      "answer": "Contain other components"
     },
     {
       "id": 19,
-      "question": "Leaves of parse tree are:",
-      "options": [
-        "Non-terminals",
-        "Variables",
-        "Terminals",
-        "Productions"
-      ],
-      "answer": "Terminals"
+      "question": "Which of the following is a container?",
+      "options": ["Button", "Label", "Frame", "Checkbox"],
+      "answer": "Frame"
     },
     {
       "id": 20,
-      "question": "Top-down parser starts from:",
-      "options": [
-        "Leaves",
-        "Tokens",
-        "Root",
-        "End"
-      ],
-      "answer": "Root"
+      "question": "Frame is used to create:",
+      "options": ["Menu", "Top-level window", "Button", "Dialog only"],
+      "answer": "Top-level window"
     },
     {
       "id": 21,
-      "question": "Recursive descent parser is:",
-      "options": [
-        "Bottom-up",
-        "Top-down",
-        "Hybrid",
-        "None"
-      ],
-      "answer": "Top-down"
+      "question": "Panel is mainly used for:",
+      "options": ["Grouping components", "Handling events", "Drawing text", "Compiling code"],
+      "answer": "Grouping components"
     },
     {
       "id": 22,
-      "question": "LL(1) parser uses:",
-      "options": [
-        "One lookahead symbol",
-        "Two lookaheads",
-        "Three lookaheads",
-        "None"
-      ],
-      "answer": "One lookahead symbol"
+      "question": "Canvas is used for:",
+      "options": ["Graphics drawing", "Database operations", "Thread control", "Menus"],
+      "answer": "Graphics drawing"
     },
     {
       "id": 23,
-      "question": "Semantic errors relate to:",
-      "options": [
-        "Meaning",
-        "Syntax",
-        "Tokens",
-        "Parsing"
-      ],
-      "answer": "Meaning"
+      "question": "Window class is:",
+      "options": ["Independent top-level container", "Button", "Listener", "Layout"],
+      "answer": "Independent top-level container"
     },
     {
       "id": 24,
-      "question": "Syntax errors are detected during:",
-      "options": [
-        "Parsing",
-        "Linking",
-        "Loading",
-        "Execution"
-      ],
-      "answer": "Parsing"
+      "question": "Graphics class is used for:",
+      "options": ["Drawing shapes and text", "Handling events", "Networking", "File operations"],
+      "answer": "Drawing shapes and text"
     },
     {
       "id": 25,
-      "question": "Left recursion causes problem in:",
-      "options": [
-        "Top-down parsing",
-        "Linking",
-        "Loading",
-        "Optimization"
-      ],
-      "answer": "Top-down parsing"
+      "question": "Which AWT control displays non-editable text?",
+      "options": ["TextField", "Button", "Label", "TextArea"],
+      "answer": "Label"
     },
     {
       "id": 26,
-      "question": "FIRST set contains:",
-      "options": [
-        "Last symbols",
-        "Starting terminals",
-        "Variables",
-        "Productions"
-      ],
-      "answer": "Starting terminals"
+      "question": "Which AWT control is used for user input in a single line?",
+      "options": ["TextArea", "Label", "TextField", "Canvas"],
+      "answer": "TextField"
     },
     {
       "id": 27,
-      "question": "FOLLOW set contains:",
-      "options": [
-        "Following terminals",
-        "Variables",
-        "Tokens",
-        "Grammar"
-      ],
-      "answer": "Following terminals"
+      "question": "Which control is used to create clickable buttons?",
+      "options": ["Checkbox", "Button", "Label", "Panel"],
+      "answer": "Button"
     },
     {
       "id": 28,
-      "question": "$ belongs to:",
-      "options": [
-        "FIRST",
-        "FOLLOW(Start Symbol)",
-        "Grammar",
-        "Parse Tree"
-      ],
-      "answer": "FOLLOW(Start Symbol)"
+      "question": "TextArea supports:",
+      "options": ["Single line text", "Multiple line text", "Graphics", "Menus"],
+      "answer": "Multiple line text"
     },
     {
       "id": 29,
-      "question": "Parser belongs to:",
-      "options": [
-        "Syntax Analysis",
-        "Lexical Analysis",
-        "Linking",
-        "Loading"
-      ],
-      "answer": "Syntax Analysis"
+      "question": "A MenuBar contains:",
+      "options": ["Menus", "Buttons", "Panels", "Labels"],
+      "answer": "Menus"
+    },
+    {
+      "id": 30,
+      "question": "MenuItem is used to:",
+      "options": ["Create menu options", "Create frames", "Handle events", "Draw graphics"],
+      "answer": "Create menu options"
     },
     {
       "id": 31,
-      "question": "What is the output of a compiler?",
-      "options": [
-        "Object Code",
-        "Source Code",
-        "Parse Tree",
-        "Token Stream"
-      ],
-      "answer": "Object Code"
+      "question": "Dialog boxes are used to:",
+      "options": ["Display messages and collect user input", "Compile programs", "Manage memory", "Handle threads"],
+      "answer": "Display messages and collect user input"
     },
     {
       "id": 32,
-      "question": "What is the output of an interpreter?",
-      "options": [
-        "Object Code",
-        "Immediate Execution",
-        "Executable File",
-        "Parse Tree"
-      ],
-      "answer": "Immediate Execution"
+      "question": "Choice control allows:",
+      "options": ["Multiple selections", "Single selection from dropdown", "Text editing", "Drawing"],
+      "answer": "Single selection from dropdown"
     },
     {
       "id": 33,
-      "question": "LEX tool uses:",
-      "options": [
-        "Regular Expressions",
-        "Context-Free Grammar",
-        "Parse Trees",
-        "Syntax Trees"
-      ],
-      "answer": "Regular Expressions"
+      "question": "List control can support:",
+      "options": ["Only single selection", "Single and multiple selection", "No selection", "Text editing"],
+      "answer": "Single and multiple selection"
     },
     {
       "id": 34,
-      "question": "White spaces are removed by:",
-      "options": [
-        "Semantic Analyzer",
-        "Parser",
-        "Lexical Analyzer",
-        "Linker"
-      ],
-      "answer": "Lexical Analyzer"
+      "question": "Which event is generated by a Checkbox?",
+      "options": ["ActionEvent", "ItemEvent", "KeyEvent", "MouseEvent"],
+      "answer": "ItemEvent"
     },
     {
       "id": 35,
-      "question": "Comments are removed by:",
-      "options": [
-        "Parser",
-        "Compiler Driver",
-        "Lexical Analyzer",
-        "Loader"
-      ],
-      "answer": "Lexical Analyzer"
-    },
-    {
-      "id": 36,
-      "question": "Parse tree represents:",
-      "options": [
-        "Derivation",
-        "Optimization",
-        "Linking",
-        "Execution"
-      ],
-      "answer": "Derivation"
-    },
-    {
-      "id": 37,
-      "question": "LL stands for:",
-      "options": [
-        "Left-Left",
-        "Last Left",
-        "Left Linear",
-        "Left to Right scan, Leftmost Derivation"
-      ],
-      "answer": "Left to Right scan, Leftmost Derivation"
-    },
-    {
-      "id": 38,
-      "question": "An ambiguous grammar has:",
-      "options": [
-        "One Parse Tree",
-        "More than One Parse Tree",
-        "No Parse Tree",
-        "Infinite Tokens"
-      ],
-      "answer": "More than One Parse Tree"
-    },
-    {
-      "id": 39,
-      "question": "In CFG, the left side of a production contains:",
-      "options": [
-        "Single Non-terminal",
-        "Multiple Non-terminals",
-        "Terminal Symbol",
-        "Token"
-      ],
-      "answer": "Single Non-terminal"
-    },
-    {
-      "id": 40,
-      "question": "Semantic analyzer checks:",
-      "options": [
-        "Lexemes",
-        "Tokens",
-        "Type Compatibility",
-        "Comments"
-      ],
-      "answer": "Type Compatibility"
-    },
-    {
-      "id": 41,
-      "question": "A top-down parser starts expansion from:",
-      "options": [
-        "Start Symbol",
-        "Terminal Symbol",
-        "Leaf Node",
-        "Operator"
-      ],
-      "answer": "Start Symbol"
-    },
-    {
-      "id": 42,
-      "question": "FIRST(E) contains:",
-      "options": [
-        "Ending Symbols",
-        "Beginning Terminals",
-        "Operators Only",
-        "Variables Only"
-      ],
-      "answer": "Beginning Terminals"
-    },
-    {
-      "id": 43,
-      "question": "FOLLOW(E) contains:",
-      "options": [
-        "Previous Symbols",
-        "Non-terminals",
-        "Start Symbols",
-        "Possible Following Terminals"
-      ],
-      "answer": "Possible Following Terminals"
-    },
-    {
-      "id": 44,
-      "question": "The linker resolves:",
-      "options": [
-        "Tokens",
-        "Parse Trees",
-        "External References",
-        "Syntax Errors"
-      ],
-      "answer": "External References"
-    },
-    {
-      "id": 45,
-      "question": "A pass may be:",
-      "options": [
-        "Single Only",
-        "Double Only",
-        "Triple Only",
-        "Single or Multiple"
-      ],
-      "answer": "Single or Multiple"
-    },
-    {
-      "id": 46,
-      "question": "The token stream is passed to:",
-      "options": [
-        "Parser",
-        "Linker",
-        "Loader",
-        "Optimizer"
-      ],
-      "answer": "Parser"
-    },
-    {
-      "id": 47,
-      "question": "Parser output is:",
-      "options": [
-        "Tokens",
-        "Parse Tree",
-        "Object Code",
-        "Symbol Table"
-      ],
-      "answer": "Parse Tree"
-    },
-    {
-      "id": 48,
-      "question": "Semantic errors are detected by:",
-      "options": [
-        "Lexical Analyzer",
-        "Parser",
-        "Semantic Analyzer",
-        "Linker"
-      ],
-      "answer": "Semantic Analyzer"
-    },
-    {
-      "id": 49,
-      "question": "Recursive descent parser uses:",
-      "options": [
-        "Procedures",
-        "Stacks",
-        "Queues",
-        "Arrays"
-      ],
-      "answer": "Procedures"
-    },
-    {
-      "id": 50,
-      "question": "LL(1) grammar avoids:",
-      "options": [
-        "Parsing",
-        "Derivation",
-        "Tokens",
-        "Backtracking"
-      ],
-      "answer": "Backtracking"
-    },
-    {
-      "id": 51,
-      "question": "Which of the following is a lexeme?",
-      "options": [
-        "count",
-        "identifier",
-        "token",
-        "pattern"
-      ],
-      "answer": "count"
-    },
-    {
-      "id": 52,
-      "question": "Which of the following is a pattern?",
-      "options": [
-        "count",
-        "[a-z]+",
-        "token",
-        "parser"
-      ],
-      "answer": "[a-z]+"
-    },
-    {
-      "id": 53,
-      "question": "The compiler phase after lexical analysis is:",
-      "options": [
-        "Semantic Analysis",
-        "Code Generation",
-        "Syntax Analysis",
-        "Linking"
-      ],
-      "answer": "Syntax Analysis"
-    },
-    {
-      "id": 54,
-      "question": "Intermediate code is generated before:",
-      "options": [
-        "Parsing",
-        "Scanning",
-        "Semantic Analysis",
-        "Optimization"
-      ],
-      "answer": "Optimization"
-    },
-    {
-      "id": 55,
-      "question": "Bottom-up parsing starts from:",
-      "options": [
-        "Leaves",
-        "Root",
-        "Start Symbol",
-        "Non-terminal"
-      ],
-      "answer": "Leaves"
-    },
-    {
-      "id": 56,
-      "question": "\u03b5 represents:",
-      "options": [
-        "End Marker",
-        "Empty String",
-        "Terminal",
-        "Identifier"
-      ],
-      "answer": "Empty String"
-    },
-    {
-      "id": 57,
-      "question": "Which is a non-terminal?",
-      "options": [
-        "id",
-        "+",
-        "E",
-        "10"
-      ],
-      "answer": "E"
-    },
-    {
-      "id": 58,
-      "question": "Which is a terminal?",
-      "options": [
-        "id",
-        "E",
-        "S",
-        "Expr"
-      ],
-      "answer": "id"
-    },
-    {
-      "id": 59,
-      "question": "A grammar rule is called:",
-      "options": [
-        "Token",
-        "Pattern",
-        "Statement",
-        "Production"
-      ],
-      "answer": "Production"
-    },
-    {
-      "id": 60,
-      "question": "Parser checks:",
-      "options": [
-        "Syntax",
-        "Meaning",
-        "Linking",
-        "Loading"
-      ],
-      "answer": "Syntax"
-    },
-    {
-      "id": 61,
-      "question": "Semantic analyzer checks:",
-      "options": [
-        "Structure",
-        "Meaning",
-        "Tokens",
-        "Grammar"
-      ],
-      "answer": "Meaning"
-    },
-    {
-      "id": 62,
-      "question": "Code optimization improves:",
-      "options": [
-        "Compilation Time Only",
-        "Syntax",
-        "Efficiency",
-        "Linking"
-      ],
-      "answer": "Efficiency"
-    },
-    {
-      "id": 63,
-      "question": "Linker combines:",
-      "options": [
-        "Object Modules",
-        "Tokens",
-        "Trees",
-        "Lexemes"
-      ],
-      "answer": "Object Modules"
-    },
-    {
-      "id": 64,
-      "question": "Loader loads:",
-      "options": [
-        "Tokens",
-        "Source Program",
-        "Object Code",
-        "Executable Program"
-      ],
-      "answer": "Executable Program"
-    },
-    {
-      "id": 65,
-      "question": "In Regular Expressions, '*' denotes:",
-      "options": [
-        "Union",
-        "Closure",
-        "Concatenation",
-        "Addition"
-      ],
-      "answer": "Closure"
-    },
-    {
-      "id": 66,
-      "question": "In Regular Expressions, '|' denotes:",
-      "options": [
-        "Union",
-        "Closure",
-        "Intersection",
-        "Difference"
-      ],
-      "answer": "Union"
-    },
-    {
-      "id": 67,
-      "question": "Scanner is another name for:",
-      "options": [
-        "Parser",
-        "Linker",
-        "Lexical Analyzer",
-        "Loader"
-      ],
-      "answer": "Lexical Analyzer"
-    },
-    {
-      "id": 68,
-      "question": "Compiler front end is:",
-      "options": [
-        "Machine Dependent",
-        "Machine Independent",
-        "Language Dependent Only",
-        "Hardware Dependent"
-      ],
-      "answer": "Machine Independent"
-    },
-    {
-      "id": 69,
-      "question": "Compiler back end is:",
-      "options": [
-        "Machine Dependent",
-        "Machine Independent",
-        "Grammar Dependent",
-        "Token Dependent"
-      ],
-      "answer": "Machine Dependent"
-    },
-    {
-      "id": 70,
-      "question": "The root of a parse tree is:",
-      "options": [
-        "Terminal",
-        "Operator",
-        "Identifier",
-        "Start Symbol"
-      ],
-      "answer": "Start Symbol"
-    },
-    {
-      "id": 71,
-      "question": "FOLLOW(Start Symbol) contains:",
-      "options": [
-        "$",
-        "\u03b5",
-        "#",
-        "@"
-      ],
-      "answer": "$"
-    },
-    {
-      "id": 72,
-      "question": "FIRST of a terminal symbol is:",
-      "options": [
-        "Empty Set",
-        "FOLLOW Set",
-        "Itself",
-        "Start Symbol"
-      ],
-      "answer": "Itself"
-    },
-    {
-      "id": 73,
-      "question": "CFG is useful for describing:",
-      "options": [
-        "Hardware Design",
-        "Programming Languages",
-        "Operating Systems",
-        "Databases"
-      ],
-      "answer": "Programming Languages"
-    },
-    {
-      "id": 74,
-      "question": "Left recursion is removed for:",
-      "options": [
-        "LL Parsing",
-        "LR Parsing",
-        "Linking",
-        "Loading"
-      ],
-      "answer": "LL Parsing"
-    },
-    {
-      "id": 75,
-      "question": "LL(1) parsing table uses:",
-      "options": [
-        "FIRST only",
-        "FOLLOW only",
-        "Parse Trees",
-        "FIRST and FOLLOW"
-      ],
-      "answer": "FIRST and FOLLOW"
-    },
-    {
-      "id": 76,
-      "question": "Which tool generates parsers?",
-      "options": [
-        "LEX",
-        "YACC",
-        "GCC",
-        "JAVA"
-      ],
-      "answer": "YACC"
-    },
-    {
-      "id": 77,
-      "question": "Which tool generates scanners?",
-      "options": [
-        "LEX",
-        "YACC",
-        "GCC",
-        "PYTHON"
-      ],
-      "answer": "LEX"
-    },
-    {
-      "id": 78,
-      "question": "An identifier cannot start with:",
-      "options": [
-        "Letter",
-        "Underscore",
-        "Digit",
-        "Alphabet"
-      ],
-      "answer": "Digit"
-    },
-    {
-      "id": 79,
-      "question": "A number token belongs to:",
-      "options": [
-        "Identifier",
-        "Literal",
-        "Operator",
-        "Keyword"
-      ],
-      "answer": "Literal"
-    },
-    {
-      "id": 80,
-      "question": "Compilation errors occur before:",
-      "options": [
-        "Execution",
-        "Loading",
-        "Linking",
-        "Optimization"
-      ],
-      "answer": "Execution"
-    },
-    {
-      "id": 81,
-      "question": "Internal nodes of a parse tree are:",
-      "options": [
-        "Terminals",
-        "Operators",
-        "Tokens",
-        "Non-terminals"
-      ],
-      "answer": "Non-terminals"
-    },
-    {
-      "id": 82,
-      "question": "Grammar ambiguity causes:",
-      "options": [
-        "Multiple Derivations",
-        "Single Derivation",
-        "No Derivation",
-        "Infinite Loops"
-      ],
-      "answer": "Multiple Derivations"
-    },
-    {
-      "id": 83,
-      "question": "Example of semantic error:",
-      "options": [
-        "Missing Semicolon",
-        "Missing Parenthesis",
-        "Type Mismatch",
-        "Invalid Token"
-      ],
-      "answer": "Type Mismatch"
-    },
-    {
-      "id": 84,
-      "question": "Example of syntax error:",
-      "options": [
-        "Type Mismatch",
-        "Missing Semicolon",
-        "Undeclared Variable",
-        "Overflow"
-      ],
-      "answer": "Missing Semicolon"
-    },
-    {
-      "id": 85,
-      "question": "Token sequence is used by:",
-      "options": [
-        "Parser",
-        "Linker",
-        "Loader",
-        "Optimizer"
-      ],
-      "answer": "Parser"
-    },
-    {
-      "id": 86,
-      "question": "Compiler translates:",
-      "options": [
-        "Assembly Language",
-        "Object Code",
-        "Machine Code",
-        "High-Level Language"
-      ],
-      "answer": "High-Level Language"
-    },
-    {
-      "id": 87,
-      "question": "Linker runs after:",
-      "options": [
-        "Compilation",
-        "Loading",
-        "Execution",
-        "Parsing"
-      ],
-      "answer": "Compilation"
-    },
-    {
-      "id": 88,
-      "question": "Loader runs after:",
-      "options": [
-        "Compilation",
-        "Parsing",
-        "Linking",
-        "Scanning"
-      ],
-      "answer": "Linking"
-    },
-    {
-      "id": 89,
-      "question": "Recursive descent parser is:",
-      "options": [
-        "Bottom-up",
-        "Top-down",
-        "LR Parser",
-        "Shift-Reduce Parser"
-      ],
-      "answer": "Top-down"
-    },
-    {
-      "id": 90,
-      "question": "FIRST set helps in:",
-      "options": [
-        "Predictive Parsing",
-        "Linking",
-        "Loading",
-        "Optimization"
-      ],
-      "answer": "Predictive Parsing"
-    },
-    {
-      "id": 91,
-      "question": "FOLLOW set helps in:",
-      "options": [
-        "Token Generation",
-        "Lexical Analysis",
-        "Semantic Analysis",
-        "Parsing Table Construction"
-      ],
-      "answer": "Parsing Table Construction"
-    },
-    {
-      "id": 92,
-      "question": "LL(1) grammar should be:",
-      "options": [
-        "Ambiguous",
-        "Non-ambiguous",
-        "Recursive Only",
-        "Cyclic"
-      ],
-      "answer": "Non-ambiguous"
-    },
-    {
-      "id": 93,
-      "question": "CFG consists of:",
-      "options": [
-        "Productions",
-        "Tokens",
-        "Variables Only",
-        "Operators Only"
-      ],
-      "answer": "Productions"
-    },
-    {
-      "id": 94,
-      "question": "Which is a token category?",
-      "options": [
-        "Lexeme",
-        "Pattern",
-        "Keyword",
-        "Grammar"
-      ],
-      "answer": "Keyword"
-    },
-    {
-      "id": 95,
-      "question": "Which is an example of a terminal?",
-      "options": [
-        "+",
-        "Expr",
-        "E",
-        "S"
-      ],
-      "answer": "+"
-    },
-    {
-      "id": 96,
-      "question": "Which is an example of a non-terminal?",
-      "options": [
-        "+",
-        "id",
-        "*",
-        "Expr"
-      ],
-      "answer": "Expr"
-    },
-    {
-      "id": 97,
-      "question": "Parser input consists of:",
-      "options": [
-        "Source Code",
-        "Tokens",
-        "Object Code",
-        "Machine Code"
-      ],
-      "answer": "Tokens"
-    },
-    {
-      "id": 98,
-      "question": "Parser output may be:",
-      "options": [
-        "Syntax Tree",
-        "Token Stream",
-        "Object File",
-        "Executable File"
-      ],
-      "answer": "Syntax Tree"
-    },
-    {
-      "id": 99,
-      "question": "Final executable program is produced after:",
-      "options": [
-        "Scanning",
-        "Parsing",
-        "Linking",
-        "Lexical Analysis"
-      ],
-      "answer": "Linking"
-    },
-    {
-      "id": 100,
-      "question": "Compiler Design is the study of:",
-      "options": [
-        "Hardware Design",
-        "Operating Systems",
-        "Networks",
-        "Language Translation"
-      ],
-      "answer": "Language Translation"
+      "question": "Which event is generated when a button is pressed?",
+      "options": ["ItemEvent", "ActionEvent", "WindowEvent", "FocusEvent"],
+      "answer": "ActionEvent"
     }
   ]
 }
