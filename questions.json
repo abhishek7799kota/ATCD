@@ -2,213 +2,298 @@
   "quiz": [
     {
       "id": 1,
-      "question": "An event in Java AWT is:",
-      "options": ["A method", "An object representing a user action", "A class", "A variable"],
-      "answer": "An object representing a user action"
+      "question": "What is the main goal of negotiation?",
+      "options": ["To defeat the other party", "To create conflict", "To reach a mutually acceptable agreement", "To delay decisions"],
+      "answer": "To reach a mutually acceptable agreement"
     },
     {
       "id": 2,
-      "question": "Which of the following is an event source?",
-      "options": ["Button", "ActionListener", "Graphics", "LayoutManager"],
-      "answer": "Button"
+      "question": "Which is the first stage of the negotiation process?",
+      "options": ["Agreement", "Preparation", "Discussion", "Clarification of Goals"],
+      "answer": "Preparation"
     },
     {
       "id": 3,
-      "question": "An event listener is:",
-      "options": ["A component", "An interface that receives events", "A container", "A layout manager"],
-      "answer": "An interface that receives events"
+      "question": "Which type of negotiation is also called 'Win-Win' negotiation?",
+      "options": ["Distributive Negotiation", "Adversarial Negotiation", "Integrative Negotiation", "Crisis Negotiation"],
+      "answer": "Integrative Negotiation"
     },
     {
       "id": 4,
-      "question": "The Delegation Event Model was introduced in:",
-      "options": ["Java 1.0", "Java 1.1", "Java 2", "Java 5"],
-      "answer": "Java 1.1"
+      "question": "In distributive negotiation, the situation is viewed as:",
+      "options": ["Unlimited resources", "Shared partnership", "A fixed pie", "Mutual cooperation"],
+      "answer": "A fixed pie"
     },
     {
       "id": 5,
-      "question": "In Delegation Event Model, events are handled by:",
-      "options": ["Compiler", "Event Listeners", "JVM only", "Parser"],
-      "answer": "Event Listeners"
+      "question": "Which negotiation involves a neutral third party helping both sides reach agreement?",
+      "options": ["Adversarial Negotiation", "Mediated Negotiation", "Cross-Cultural Negotiation", "Intra-Team Negotiation"],
+      "answer": "Mediated Negotiation"
     },
     {
       "id": 6,
-      "question": "Which package contains AWT classes?",
-      "options": ["java.io", "java.awt", "java.net", "java.sql"],
-      "answer": "java.awt"
+      "question": "What does BATNA stand for in negotiation?",
+      "options": ["Best Action To Negotiate Again", "Better Agreement Through Negotiation Approach", "Best Alternative to a Negotiated Agreement", "Basic Approach to Negotiation and Agreement"],
+      "answer": "Best Alternative to a Negotiated Agreement"
     },
     {
       "id": 7,
-      "question": "Which class is the superclass of all AWT components?",
-      "options": ["Object", "Component", "Container", "Frame"],
-      "answer": "Component"
+      "question": "Which of the following is a benefit of negotiation skills?",
+      "options": ["Increased misunderstandings", "Reduced communication", "Better decision-making", "Avoidance of teamwork"],
+      "answer": "Better decision-making"
     },
     {
       "id": 8,
-      "question": "Which class is an event class?",
-      "options": ["ActionEvent", "Frame", "Button", "Panel"],
-      "answer": "ActionEvent"
+      "question": "Group Discussion generally involves how many participants?",
+      "options": ["1–3 participants", "5–15 participants", "20–30 participants", "More than 50 participants"],
+      "answer": "5–15 participants"
     },
     {
       "id": 9,
-      "question": "ActionEvent is generated when:",
-      "options": ["Mouse moves", "Button is clicked", "Key is pressed", "Window closes"],
-      "answer": "Button is clicked"
+      "question": "Which of the following is a feature of Group Discussion?",
+      "options": ["Individual presentation", "Topic-centered discussion", "Written examination", "One-way communication"],
+      "answer": "Topic-centered discussion"
     },
     {
       "id": 10,
-      "question": "Which interface handles ActionEvent?",
-      "options": ["MouseListener", "KeyListener", "ActionListener", "WindowListener"],
-      "answer": "ActionListener"
+      "question": "In the GD process, which stage involves exchanging ideas and debating viewpoints?",
+      "options": ["Preparation", "Introduction", "Discussion", "Summarization"],
+      "answer": "Discussion"
     },
     {
       "id": 11,
-      "question": "Mouse events are handled using:",
-      "options": ["MouseListener", "ActionListener", "KeyListener", "FocusListener"],
-      "answer": "MouseListener"
+      "question": "Which characteristic of GD refers to participants sharing unique viewpoints?",
+      "options": ["Time-Bound", "Leadership", "Diverse Perspectives", "Summarization"],
+      "answer": "Diverse Perspectives"
     },
     {
       "id": 12,
-      "question": "Which method is called when the mouse is clicked?",
-      "options": ["mousePressed()", "mouseMoved()", "mouseClicked()", "mouseDragged()"],
-      "answer": "mouseClicked()"
+      "question": "Which skill is evaluated in a Group Discussion?",
+      "options": ["Silent reading only", "Teamwork and collaboration", "Speaking speed", "Note making ability"],
+      "answer": "Teamwork and collaboration"
     },
     {
       "id": 13,
-      "question": "Which method is called when a key is pressed?",
-      "options": ["keyPressed()", "keyTyped()", "keyReleased()", "mousePressed()"],
-      "answer": "keyPressed()"
+      "question": "Which of the following is a prerequisite for successful GD participation?",
+      "options": ["Interrupting others frequently", "Poor listening skills", "Effective communication", "Avoiding teamwork"],
+      "answer": "Effective communication"
     },
     {
       "id": 14,
-      "question": "KeyListener interface contains:",
-      "options": ["1 method", "2 methods", "3 methods", "4 methods"],
-      "answer": "3 methods"
+      "question": "Which type of GD is based on analysing a situation or problem?",
+      "options": ["Topic-Based GD", "Article-Based GD", "Case-Based GD", "Abstract GD"],
+      "answer": "Case-Based GD"
     },
     {
       "id": 15,
-      "question": "Which is NOT a KeyListener method?",
-      "options": ["keyPressed()", "keyReleased()", "keyTyped()", "keyClicked()"],
-      "answer": "keyClicked()"
+      "question": "Which of the following is a 'Do' in Group Discussion?",
+      "options": ["Interrupt others while speaking", "Dominate the discussion", "Respect others’ opinions", "Go off topic frequently"],
+      "answer": "Respect others’ opinions"
     },
     {
       "id": 16,
-      "question": "Adapter classes are used to:",
-      "options": ["Handle database", "Provide default implementations of listener interfaces", "Create layouts", "Compile programs"],
-      "answer": "Provide default implementations of listener interfaces"
+      "question": "Deductive reasoning mainly moves from:",
+      "options": ["Specific to general", "General to specific", "Opinion to fact", "Emotion to logic"],
+      "answer": "General to specific"
     },
     {
       "id": 17,
-      "question": "WindowAdapter is an example of:",
-      "options": ["Interface", "Component", "Adapter Class", "Event Source"],
-      "answer": "Adapter Class"
+      "question": "Inductive reasoning is commonly used in:",
+      "options": ["Poetry writing", "Scientific investigations", "Singing", "Painting"],
+      "answer": "Scientific investigations"
     },
     {
       "id": 18,
-      "question": "A container can:",
-      "options": ["Store files", "Contain other components", "Compile code", "Handle threads"],
-      "answer": "Contain other components"
+      "question": "Analytical thinking helps to:",
+      "options": ["Ignore details", "Break down complex problems", "Avoid decision making", "Depend on emotions"],
+      "answer": "Break down complex problems"
     },
     {
       "id": 19,
-      "question": "Which of the following is a container?",
-      "options": ["Button", "Label", "Frame", "Checkbox"],
-      "answer": "Frame"
+      "question": "Critical thinking involves:",
+      "options": ["Blind acceptance", "Evaluating evidence carefully", "Ignoring viewpoints", "Guesswork"],
+      "answer": "Evaluating evidence carefully"
     },
     {
       "id": 20,
-      "question": "Frame is used to create:",
-      "options": ["Menu", "Top-level window", "Button", "Dialog only"],
-      "answer": "Top-level window"
+      "question": "Which activity helps develop logical thinking?",
+      "options": ["Playing Sudoku", "Sleeping more", "Avoiding questions", "Ignoring discussions"],
+      "answer": "Playing Sudoku"
     },
     {
       "id": 21,
-      "question": "Panel is mainly used for:",
-      "options": ["Grouping components", "Handling events", "Drawing text", "Compiling code"],
-      "answer": "Grouping components"
+      "question": "Decision making is the process of:",
+      "options": ["Delaying action", "Choosing the best alternative", "Avoiding risks", "Ignoring problems"],
+      "answer": "Choosing the best alternative"
     },
     {
       "id": 22,
-      "question": "Canvas is used for:",
-      "options": ["Graphics drawing", "Database operations", "Thread control", "Menus"],
-      "answer": "Graphics drawing"
+      "question": "The first step in decision making is:",
+      "options": ["Taking action", "Gathering information", "Identifying the problem", "Evaluating results"],
+      "answer": "Identifying the problem"
     },
     {
       "id": 23,
-      "question": "Window class is:",
-      "options": ["Independent top-level container", "Button", "Listener", "Layout"],
-      "answer": "Independent top-level container"
+      "question": "Which type of decision making is based on facts and analysis?",
+      "options": ["Emotional", "Rational", "Intuitive", "Impulsive"],
+      "answer": "Rational"
     },
     {
       "id": 24,
-      "question": "Graphics class is used for:",
-      "options": ["Drawing shapes and text", "Handling events", "Networking", "File operations"],
-      "answer": "Drawing shapes and text"
+      "question": "Problem solving is the process of:",
+      "options": ["Ignoring difficulties", "Finding solutions to issues", "Creating conflicts", "Delaying decisions"],
+      "answer": "Finding solutions to issues"
     },
     {
       "id": 25,
-      "question": "Which AWT control displays non-editable text?",
-      "options": ["TextField", "Button", "Label", "TextArea"],
-      "answer": "Label"
+      "question": "The first step in problem solving is:",
+      "options": ["Applying solutions", "Reviewing results", "Understanding the problem", "Brainstorming ideas"],
+      "answer": "Understanding the problem"
     },
     {
       "id": 26,
-      "question": "Which AWT control is used for user input in a single line?",
-      "options": ["TextArea", "Label", "TextField", "Canvas"],
-      "answer": "TextField"
+      "question": "Brainstorming helps in:",
+      "options": ["Avoiding ideas", "Generating multiple solutions", "Ignoring creativity", "Delaying action"],
+      "answer": "Generating multiple solutions"
     },
     {
       "id": 27,
-      "question": "Which control is used to create clickable buttons?",
-      "options": ["Checkbox", "Button", "Label", "Panel"],
-      "answer": "Button"
+      "question": "The Fishbone Method is also called:",
+      "options": ["Pyramid Diagram", "Ishikawa Diagram", "Circle Method", "Matrix Method"],
+      "answer": "Ishikawa Diagram"
     },
     {
       "id": 28,
-      "question": "TextArea supports:",
-      "options": ["Single line text", "Multiple line text", "Graphics", "Menus"],
-      "answer": "Multiple line text"
+      "question": "The 5 Why’s Method mainly helps to:",
+      "options": ["Increase confusion", "Find the root cause of a problem", "Avoid analysis", "Delay solutions"],
+      "answer": "Find the root cause of a problem"
     },
     {
       "id": 29,
-      "question": "A MenuBar contains:",
-      "options": ["Menus", "Buttons", "Panels", "Labels"],
-      "answer": "Menus"
+      "question": "SWOT Analysis stands for:",
+      "options": ["Strengths, Weaknesses, Opportunities, Threats", "Skills, Work, Options, Tasks", "Systems, Workflows, Outcomes, Targets", "Strengths, Work, Opinions, Threats"],
+      "answer": "Strengths, Weaknesses, Opportunities, Threats"
     },
     {
       "id": 30,
-      "question": "MenuItem is used to:",
-      "options": ["Create menu options", "Create frames", "Handle events", "Draw graphics"],
-      "answer": "Create menu options"
+      "question": "Mind mapping is mainly used for:",
+      "options": ["Memorizing answers only", "Visualizing ideas and connections", "Avoiding planning", "Ignoring causes"],
+      "answer": "Visualizing ideas and connections"
     },
     {
       "id": 31,
-      "question": "Dialog boxes are used to:",
-      "options": ["Display messages and collect user input", "Compile programs", "Manage memory", "Handle threads"],
-      "answer": "Display messages and collect user input"
+      "question": "Multimedia communication combines:",
+      "options": ["Only text and audio", "Text, images, audio, and video", "Only images", "Only animation"],
+      "answer": "Text, images, audio, and video"
     },
     {
       "id": 32,
-      "question": "Choice control allows:",
-      "options": ["Multiple selections", "Single selection from dropdown", "Text editing", "Drawing"],
-      "answer": "Single selection from dropdown"
+      "question": "One major advantage of multimedia communication is:",
+      "options": ["Reduced understanding", "Increased engagement", "Limited interaction", "Slow communication"],
+      "answer": "Increased engagement"
     },
     {
       "id": 33,
-      "question": "List control can support:",
-      "options": ["Only single selection", "Single and multiple selection", "No selection", "Text editing"],
-      "answer": "Single and multiple selection"
+      "question": "Email stands for:",
+      "options": ["Electric Mail", "Electronic Mail", "Easy Mail", "Express Mail"],
+      "answer": "Electronic Mail"
     },
     {
       "id": 34,
-      "question": "Which event is generated by a Checkbox?",
-      "options": ["ActionEvent", "ItemEvent", "KeyEvent", "MouseEvent"],
-      "answer": "ItemEvent"
+      "question": "Which email feature hides recipient addresses from others?",
+      "options": ["To", "CC", "BCC", "Reply"],
+      "answer": "BCC"
     },
     {
       "id": 35,
-      "question": "Which event is generated when a button is pressed?",
-      "options": ["ItemEvent", "ActionEvent", "WindowEvent", "FocusEvent"],
-      "answer": "ActionEvent"
-    }
+      "question": "Which type of email is mainly used for official communication?",
+      "options": ["Informal Email", "Promotional Email", "Formal Email", "Friendly Email"],
+      "answer": "Formal Email"
+    },
+    {
+      "id": 36,
+      "question": "Social networking refers to:",
+      "options": ["Offline communication only", "Internet-based platforms for interaction", "Newspaper advertising", "Printed communication"],
+      "answer": "Internet-based platforms for interaction"
+    },
+    {
+      "id": 37,
+      "question": "Which of the following is an example of a social networking platform?",
+      "options": ["MS Word", "Facebook", "Excel", "PowerPoint"],
+      "answer": "Facebook"
+    },
+    {
+      "id": 38,
+      "question": "User profiles in social networking act as:",
+      "options": ["Printed identity cards", "Digital identities", "Password systems", "Advertisements only"],
+      "answer": "Digital identities"
+    },
+    {
+      "id": 39,
+      "question": "Hashtags are mainly used to:",
+      "options": ["Delete content", "Categorize and discover content", "Block users", "Reduce engagement"],
+      "answer": "Categorize and discover content"
+    },
+    {
+      "id": 40,
+      "question": "Social networking can negatively affect users through:",
+      "options": ["Better collaboration", "Cyberbullying and misinformation", "Knowledge sharing", "Professional networking"],
+      "answer": "Cyberbullying and misinformation"
+    },
+  {
+    "id": 41,
+    "question": "Multimedia communication combines:",
+    "options": [
+      "Only text and audio",
+      "Text, images, audio, and video",
+      "Only images",
+      "Only animation"
+    ],
+    "answer": "Text, images, audio, and video"
+  },
+  {
+    "id": 42,
+    "question": "One major advantage of multimedia communication is:",
+    "options": [
+      "Reduced understanding",
+      "Increased engagement",
+      "Limited interaction",
+      "Slow communication"
+    ],
+    "answer": "Increased engagement"
+  },
+  {
+    "id": 43,
+    "question": "Which feature of multimedia helps people remember information longer?",
+    "options": [
+      "Better retention",
+      "High cost",
+      "Technical issues",
+      "Large file size"
+    ],
+    "answer": "Better retention"
+  },
+  {
+    "id": 44,
+    "question": "Which of the following is a disadvantage of multimedia communication?",
+    "options": [
+      "Global communication",
+      "Interactive experience",
+      "High cost of production",
+      "Enhanced understanding"
+    ],
+    "answer": "High cost of production"
+  },
+  {
+    "id": 45,
+    "question": "Multimedia supports remote communication through:",
+    "options": [
+      "Printed notices",
+      "Video conferencing tools",
+      "Newspapers only",
+      "Posters"
+    ],
+    "answer": "Video conferencing tools"
+  }
   ]
 }
